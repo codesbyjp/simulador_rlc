@@ -1,0 +1,17 @@
+# PyCharm e IntelliJ
+.idea/
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Configurações locais
+.env
+
+# Sistemas operacionais
+.DS_Store
+Thumbs.db
